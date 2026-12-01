@@ -29,6 +29,11 @@ Each tool document should include:
 4. Hands-on exercises
 5. Architecture and behavioral questions
 
+## Current interview guides
+
+- [Git interview preparation](01-git/README.md)
+- [Docker interview preparation](04-docker/README.md)
+
 ## Contribution rules
 
 - Prefer practical questions over trivia.
