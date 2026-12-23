@@ -33,6 +33,10 @@ Each tool document should include:
 
 - [Git interview preparation](01-git/README.md)
 - [Docker interview preparation](04-docker/README.md)
+- [Jenkins interview preparation](05-jenkins/README.md)
+- [Terraform interview preparation](06-terraform/README.md)
+- [Argo CD interview preparation](07-argocd/README.md)
+- [Kubernetes interview preparation](08-kubernetes/README.md)
 
 ## Contribution rules
 
